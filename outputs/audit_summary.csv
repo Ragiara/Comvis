@@ -1,0 +1,7 @@
+Kategori,Total Citra,Contoh Folder Video (ID),Contoh File
+real,31949,000,000.png
+fake_Deepfakes,31843,000_003,000.png
+fake_Face2Face,31949,000_003,000.png
+fake_FaceShifter,31924,000_003,000.png
+fake_FaceSwap,31954,000_003,000.png
+fake_NeuralTextures,31931,000_003,000.png
